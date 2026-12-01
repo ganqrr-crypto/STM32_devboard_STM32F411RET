@@ -20,6 +20,9 @@ The gerbers are found in the "Manufacturing" folder and the 3D STEP model of the
 
 
 # PCB
+<img width="3768" height="8160" alt="20261201_102714" src="https://github.com/user-attachments/assets/062b9a30-d2e9-4b6b-9b54-3e637d8281d2" />
+<img width="3768" height="8160" alt="20261201_102708" src="https://github.com/user-attachments/assets/a694343a-4eb7-4f4d-9ee8-10cae0cbaa00" />
+
 
 I designed this PCB in Ki Cad
 
