@@ -47,6 +47,11 @@ No ground plane picture:
 <img width="2214" height="1389" alt="image" src="https://github.com/user-attachments/assets/045539e4-0058-4773-a802-89f2e93ed9ce" />
 
 
+Build pictures:
+<img width="3768" height="8160" alt="20261201_102714" src="https://github.com/user-attachments/assets/062b9a30-d2e9-4b6b-9b54-3e637d8281d2" />
+<img width="3768" height="8160" alt="20261201_102708" src="https://github.com/user-attachments/assets/a694343a-4eb7-4f4d-9ee8-10cae0cbaa00" />
+
+
 # BOM
 
 BOM: 
@@ -71,5 +76,4 @@ BOM:
 | PCB | 5 | $9.83 | JLCPCB | |
 | **TOTAL WITH TAX AND SHIPPING** | | **$41.20** | | |
 
-<img width="3768" height="8160" alt="20261201_102714" src="https://github.com/user-attachments/assets/062b9a30-d2e9-4b6b-9b54-3e637d8281d2" />
-<img width="3768" height="8160" alt="20261201_102708" src="https://github.com/user-attachments/assets/a694343a-4eb7-4f4d-9ee8-10cae0cbaa00" />
+
